@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-11-30)
 
 <section class="features">
 
@@ -53,6 +53,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`a748681`](https://github.com/stdlib-js/stdlib/commit/a7486812c26f8e2e9070a835e1fc59119feaca09) - **docs:** update REPL namespace documentation [(#16998)](https://github.com/stdlib-js/stdlib/pull/16998) _(by stdlib-bot)_
 -   [`cbaa138`](https://github.com/stdlib-js/stdlib/commit/cbaa13865092d8ad1f3baa08fd95ebee7a2c1f6d) - **docs:** update REPL namespace documentation [(#16968)](https://github.com/stdlib-js/stdlib/pull/16968) _(by stdlib-bot)_
 -   [`3900796`](https://github.com/stdlib-js/stdlib/commit/39007960bdcf5cfa3feb1ac527a0a2e0224ce7ed) - **docs:** update REPL namespace documentation [(#16915)](https://github.com/stdlib-js/stdlib/pull/16915) _(by stdlib-bot)_
 -   [`45bd413`](https://github.com/stdlib-js/stdlib/commit/45bd4137c14f21db9c56ddc91b871a4b5853b31b) - **docs:** update REPL namespace documentation [(#16741)](https://github.com/stdlib-js/stdlib/pull/16741) _(by stdlib-bot)_
