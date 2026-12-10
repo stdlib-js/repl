@@ -39,9 +39,9 @@
 
 ### Closed Issues
 
-A total of 2 issues were closed in this release:
+A total of 3 issues were closed in this release:
 
-[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#14646](https://github.com/stdlib-js/stdlib/issues/14646)
+[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#14646](https://github.com/stdlib-js/stdlib/issues/14646), [#15970](https://github.com/stdlib-js/stdlib/issues/15970)
 
 </section>
 
@@ -53,6 +53,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`c6d7b78`](https://github.com/stdlib-js/stdlib/commit/c6d7b7844149b5190e1b6dbcc1fb6fcfa66ba8cc) - **chore:** fix JavaScript lint errors [(#15976)](https://github.com/stdlib-js/stdlib/pull/15976) _(by Devansh Patel)_
 -   [`50bc753`](https://github.com/stdlib-js/stdlib/commit/50bc7539fd2c384ffc8d8a9b6ccd51252f0ac9a0) - **docs:** update REPL namespace documentation [(#17286)](https://github.com/stdlib-js/stdlib/pull/17286) _(by stdlib-bot)_
 -   [`ddf5b92`](https://github.com/stdlib-js/stdlib/commit/ddf5b929807e957ff94cc2522308987e06089787) - **docs:** update REPL namespace documentation [(#17063)](https://github.com/stdlib-js/stdlib/pull/17063) _(by stdlib-bot)_
 -   [`a748681`](https://github.com/stdlib-js/stdlib/commit/a7486812c26f8e2e9070a835e1fc59119feaca09) - **docs:** update REPL namespace documentation [(#16998)](https://github.com/stdlib-js/stdlib/pull/16998) _(by stdlib-bot)_
@@ -123,10 +124,11 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Athan Reines
+-   Devansh Patel
 -   Jean Carlos Vargas
 -   JoyBoy
 -   Philipp Burckhardt
