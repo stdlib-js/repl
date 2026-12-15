@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-15)
 
 <section class="features">
 
@@ -53,6 +53,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`61462dc`](https://github.com/stdlib-js/stdlib/commit/61462dc0c758da95ea63a0eec038197d6a6a9f1b) - **docs:** update REPL namespace documentation [(#17511)](https://github.com/stdlib-js/stdlib/pull/17511) _(by stdlib-bot)_
 -   [`a24bcc7`](https://github.com/stdlib-js/stdlib/commit/a24bcc7852184ddb17f4beb3347bc5b173cb5d75) - **docs:** update REPL namespace documentation [(#17326)](https://github.com/stdlib-js/stdlib/pull/17326) _(by stdlib-bot)_
 -   [`c6d7b78`](https://github.com/stdlib-js/stdlib/commit/c6d7b7844149b5190e1b6dbcc1fb6fcfa66ba8cc) - **chore:** fix JavaScript lint errors [(#15976)](https://github.com/stdlib-js/stdlib/pull/15976) _(by Devansh Patel)_
 -   [`50bc753`](https://github.com/stdlib-js/stdlib/commit/50bc7539fd2c384ffc8d8a9b6ccd51252f0ac9a0) - **docs:** update REPL namespace documentation [(#17286)](https://github.com/stdlib-js/stdlib/pull/17286) _(by stdlib-bot)_
