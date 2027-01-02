@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -29,6 +29,7 @@
 
 ### Bug Fixes
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
 -   [`7fc2896`](https://github.com/stdlib-js/stdlib/commit/7fc289607ea39199d1d1d1c94680dc458820a4eb) - add support for wrapped line syntax highlighting and terminal resizing in the `REPL` output stream [(#14701)](https://github.com/stdlib-js/stdlib/pull/14701)
 
 </section>
@@ -53,6 +54,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`f1fc2ba`](https://github.com/stdlib-js/stdlib/commit/f1fc2ba9639809dd3077d5f8dae9961315958fcd) - **docs:** update REPL namespace documentation [(#18043)](https://github.com/stdlib-js/stdlib/pull/18043) _(by stdlib-bot)_
 -   [`8424b24`](https://github.com/stdlib-js/stdlib/commit/8424b24586fadfd7386b91b1d1f63822d0957c28) - **docs:** update REPL namespace documentation [(#17832)](https://github.com/stdlib-js/stdlib/pull/17832) _(by stdlib-bot)_
 -   [`4208f9f`](https://github.com/stdlib-js/stdlib/commit/4208f9f38385b50cfb182ed2385d7126b15bf91b) - **docs:** update REPL namespace documentation [(#17710)](https://github.com/stdlib-js/stdlib/pull/17710) _(by stdlib-bot)_
@@ -131,7 +133,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Athan Reines
@@ -139,6 +141,7 @@ A total of 6 people contributed to this release. Thank you to the following cont
 -   Jean Carlos Vargas
 -   JoyBoy
 -   Philipp Burckhardt
+-   Uday Gund
 
 </section>
 
